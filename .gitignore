@@ -1,0 +1,9 @@
+/build/
+.build/
+.DS_Store
+*.app/
+*.zip
+*.log
+*.dSYM/
+.env*
+xcuserdata/
